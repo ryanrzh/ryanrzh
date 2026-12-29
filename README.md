@@ -1,92 +1,194 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:003566,100:0060a0&height=220&section=header&text=RYAN%20RIZKYANSYAH&fontSize=70&fontColor=ffffff&fontAlignY=35&desc=Full-Stack%20Dev%20%7C%20Game%20Dev%20%7C%20Software%20Engineer&descAlignY=60&descSize=20&animation=fadeIn" width="100%" />
-</div>
 
-<h3 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=22&pause=1000&color=0060A0&center=true&vCenter=true&width=435&lines=Building+Scalable+Web+Apps;Crafting+Interactive+Games;Engineering+Scalable+Solutions;Available+for+Freelance+Work" alt="Typing SVG" />
+<!-- ==================== HEADER ==================== -->
+
+<div align="center">
+
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F172A,100:0284C7&height=250&section=header&text=RYAN%20RIZKYANSYAH&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Game%20Developer%20%E2%80%A2%20Software%20Engineer&descSize=15&descAlignY=57&animation=fadeIn"/>
+
+  <a href="https://github.com/ryanrzh">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Scalable+Web+Applications;Creating+Immersive+Gaming+Experiences;Engineering+Efficient+Software+Solutions;Turning+Ideas+Into+Digital+Experiences" alt="Typing animation"/>
   </a>
-</h3>
 
-<br/>
+  <br/>
 
-<div align="center">
-  
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" height="28">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" height="28">
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" height="28">
-  <img src="https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" height="28">
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/Unreal_Engine-313131?style=for-the-badge&logo=unreal-engine&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/GameMaker-FF6C0A?style=for-the-badge&logo=gamemaker&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/Construct_3-003A70?style=for-the-badge&logo=construct-3&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/GDevelop-4832CC?style=for-the-badge&logo=gdevelop&logoColor=white" height="28">
-  <br/><br/>
-
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="28">
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" height="28">
-  
-</div>
-
-<br/>
-<div align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%">
-</div>
-<br/>
-
-<div align="center">
-
-![](https://github-readme-stats.vercel.app/api?username=ryanrzh&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=ryanrzh&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ryanrzh&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=yourusername&label=Profile+Views&color=8F94FB&style=flat" alt="Profile views" />
-</p>
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/colored.png" width="100%">
-</div>
-
-<br/>
-
-<div align="center">
-  <h3>🤝 LET'S WORK TOGETHER</h3>
-<br />
-  
-  <a href="https://www.freelancer.com/u/ryanrzh">
-    <img src="https://img.shields.io/badge/Hire_Me_on-Freelancer.com-29B2FE?style=for-the-badge&logo=freelancer&logoColor=white" height="40">
-  </a>
-  <br/><br/>
-  
-  <a href="https://www.linkedin.com/in/ryan-rizkyansyah-6311382a5">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" height="30">
-  </a>
-  &nbsp;
-  <a href="https://instagram.com/ryn_rzh">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" height="30">
-  </a>
-  &nbsp;
   <a href="https://ryanrzh.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-100000?style=for-the-badge&logo=vercel&logoColor=white" height="30">
+    <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=38BDF8"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ryan-rizkyansyah-6311382a5">
+    <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
+  </a>
+  <a href="https://www.freelancer.com/u/ryanrzh">
+    <img src="https://img.shields.io/badge/Hire_Me-0F172A?style=for-the-badge&logo=freelancer&logoColor=38BDF8"/>
+  </a>
+  <a href="https://instagram.com/ryn_rzh">
+    <img src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=38BDF8"/>
   </a>
 
+  <br/><br/>
+
+  <img src="https://komarev.com/ghpvc/?username=ryanrzh&label=Profile%20Views&color=0284C7&style=flat-square" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/ryanrzh?label=Followers&color=0284C7&style=flat-square&logo=github" alt="GitHub followers"/>
+  <img src="https://img.shields.io/badge/Freelance-Available-22C55E?style=flat-square" alt="Available for freelance"/>
+
 </div>
+
+<!-- ==================== ABOUT ME ==================== -->
+
+## 👨‍💻 About Me
+
+I'm **Ryan Rizkyansyah**, a developer from Indonesia 🇮🇩 with a passion for building modern digital products, interactive games, and scalable software solutions.
+
+I enjoy combining technology, creativity, and problem-solving to turn ideas into functional, engaging, and meaningful experiences.
+
+```yaml
+name: Ryan Rizkyansyah
+location: Indonesia
+roles:
+  - Full-Stack Developer
+  - Game Developer
+  - Software Engineer
+focus:
+  - Web Application Development
+  - Game Systems & Gameplay
+  - Software Architecture
+  - Performance Optimization
+  - UI/UX Implementation
+  - Artificial Intelligence & Computer Vision
+availability: Open for freelance and collaboration
+```
+
+<!-- ==================== EXPERTISE ==================== -->
+
+## 🚀 What I Do
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Web Development</h3>
+      <p>Building responsive, scalable, and maintainable full-stack web applications.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎮 Game Development</h3>
+      <p>Creating interactive games, gameplay mechanics, intelligent systems, and engaging player experiences.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ Software Engineering</h3>
+      <p>Designing efficient systems with clean architecture, modular components, and maintainable code.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 AI & Computer Vision</h3>
+      <p>Exploring intelligent automation, image processing, and practical AI-powered applications.</p>
+    </td>
+  </tr>
+</table>
+
+<!-- ==================== TECH STACK ==================== -->
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=php,js,ts,cs,python&theme=dark" alt="Programming languages"/>
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind&theme=dark" alt="Frontend technologies"/>
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=laravel,nodejs&theme=dark" alt="Backend technologies"/>
+
+### Game Development
+
+<img src="https://skillicons.dev/icons?i=unity,unreal&theme=dark" alt="Game engines"/>
 
 <br/><br/>
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0060a0,100:003566&height=80&section=footer" width="100%"/>
+<img src="https://img.shields.io/badge/GameMaker-0F172A?style=for-the-badge&logo=gamemaker&logoColor=FFFFFF"/>
+<img src="https://img.shields.io/badge/Construct_3-0F172A?style=for-the-badge&logo=construct3&logoColor=38BDF8"/>
+<img src="https://img.shields.io/badge/GDevelop-0F172A?style=for-the-badge&logo=gdevelop&logoColor=8B5CF6"/>
+
+### Database & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,docker,vercel&theme=dark" alt="Database and infrastructure"/>
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,visualstudio&theme=dark" alt="Development tools"/>
+
 </div>
+
+<!-- ==================== GITHUB STATS ==================== -->
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ryanrzh&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=38BDF8&text_color=CBD5E1&ring_color=38BDF8" alt="GitHub statistics"/>
+
+  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=ryanrzh&hide_border=true&background=0F172A&stroke=334155&ring=38BDF8&fire=38BDF8&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=38BDF8&sideLabels=CBD5E1&dates=94A3B8" alt="GitHub streak"/>
+
+  <br/><br/>
+
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ryanrzh&layout=compact&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=CBD5E1&langs_count=8" alt="Most used languages"/>
+
+</div>
+
+<!-- ==================== ACTIVITY GRAPH ==================== -->
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ryanrzh&bg_color=0F172A&color=38BDF8&line=0284C7&point=FFFFFF&area=true&area_color=0284C7&hide_border=true&custom_title=Development%20Activity" alt="Contribution activity graph"/>
+
+</div>
+
+<!-- ==================== CURRENT FOCUS ==================== -->
+
+## 🎯 Current Focus
+
+- Building scalable full-stack web applications.
+- Developing modular and data-driven game systems.
+- Improving software architecture and application performance.
+- Exploring game AI, automation, and computer vision.
+- Creating intuitive and responsive user experiences.
+
+<!-- ==================== CONTACT ==================== -->
+
+## 🤝 Let's Work Together
+
+<div align="center">
+
+  <h3>Have a project in mind?</h3>
+
+  I'm open to freelance opportunities, exciting projects, and collaborations in web development, game development, and software engineering.
+
+  <br/><br/>
+
+  <a href="https://www.freelancer.com/u/ryanrzh">
+    <img src="https://img.shields.io/badge/HIRE_ME_ON_FREELANCER-0284C7?style=for-the-badge&logo=freelancer&logoColor=white" height="35"/>
+  </a>
+
+  <br/><br/>
+
+  <a href="https://ryanrzh.vercel.app">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/ryan-rizkyansyah-6311382a5">
+    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=38BDF8"/>
+  </a>
+
+  <br/><br/>
+
+  <sub>Always learning. Always building. Always improving.</sub>
+
+</div>
+
+<!-- ==================== FOOTER ==================== -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:0F172A,100:020617&height=120&section=footer"/>
