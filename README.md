@@ -49,8 +49,6 @@ I enjoy creating meaningful digital experiences that bring together technology, 
   <img src="https://cdn.simpleicons.org/construct3/00C4B3" width="43" height="43" alt="Construct 3"/>
 </p>
 
-<sub>Unity · Unreal Engine · GameMaker · Construct 3</sub>
-
 **Database & Development Tools**
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,docker,git&theme=dark" height="43" alt="PostgreSQL, MySQL, Docker, and Git"/>
