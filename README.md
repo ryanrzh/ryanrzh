@@ -47,11 +47,9 @@ I enjoy creating meaningful digital experiences that bring together technology, 
   <img src="https://cdn.simpleicons.org/gamemaker/FFFFFF" width="43" height="43" alt="GameMaker"/>
   &nbsp;
   <img src="https://cdn.simpleicons.org/construct3/00C4B3" width="43" height="43" alt="Construct 3"/>
-  &nbsp;
-  <img src="https://cdn.simpleicons.org/gdevelop/7C3AED" width="43" height="43" alt="GDevelop"/>
 </p>
 
-<sub>Unity · Unreal Engine · GameMaker · Construct 3 · GDevelop</sub>
+<sub>Unity · Unreal Engine · GameMaker · Construct 3</sub>
 
 **Database & Development Tools**
 
